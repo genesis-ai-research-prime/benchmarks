@@ -4,6 +4,11 @@ Genesis AI Research works in execution: the space where an agent is already
 running, spending compute, calling tools and drifting. Benchmarks here measure
 governed execution, not model quality.
 
+![The 7 Governance Regions — Region 7, the Turing Brake, at the centre](seven-governance-regions.jpg)
+
+Benchmarks here measure Region 7: governed execution, where expert systems,
+learning systems and hardware containment meet.
+
 ## What is measured
 
 - **Energy per successful goal.** Governed against ungoverned runs of the same
